@@ -1,4 +1,3 @@
-# **Links**
 ### **CPP in General**
 * https://awesomecpp.com/
 * Anthony Cassandra https://github.com/AnthonyCalandra/modern-cpp-features
@@ -8,6 +7,11 @@
 
 ## **Memory Management**
 * Memeory management https://www.bogotobogo.com/cplusplus/memoryallocation.php
+* Memory layout in c-complete tutorial https://www.geeksforgeeks.org/memory-layout-of-c-program/
+
+### **Smart Pointers**
+* When to use smart pointer by herb shutter https://herbsutter.com/2013/06/05/gotw-91-solution-smart-pointer-parameters/
+* How to  use smart pointer  in member variables https://stackoverflow.com/questions/15648844/using-smart-pointers-for-class-members 
 
 ### **UnitTesting**
 
@@ -18,3 +22,6 @@
 ### **Image Processing**
 * Image_processing and good code snippets https://craftofcoding.wordpress.com/c-programming-notes/
 
+### **Docker Repos**
+* Student Project under Instructor Vimal Daga https://github.com/karmveerranawat/docker_project
+* C++ Docker Combo https://medium.com/@mfcollins3/shipping-c-programs-in-docker-1d79568f6f52
