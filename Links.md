@@ -1,5 +1,5 @@
-**### Blogs**
 
+### **Blogs**
 * https://awesomecpp.com/
 * ANOTHY Cassandra https://github.com/AnthonyCalandra/modern-cpp-features
 * Fluent C++
@@ -8,5 +8,5 @@
 * good cpp practices repo https://github.com/stan-dev
 * image_processing and good code sinepets https://craftofcoding.wordpress.com/c-programming-notes/
 
-**### Topics **
+### **Topics **
 * memeory management https://www.bogotobogo.com/cplusplus/memoryallocation.php
