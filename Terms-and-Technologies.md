@@ -1,6 +1,6 @@
 
 ## **Coding Jargons/Terms** 
-* IODD
+* IODD  Device info.
 * CTPR Design Pattern   
 
 
@@ -9,9 +9,10 @@
 * 
 
 ## **Technologies/Tools/Software**
-* HDFS
+* HDFS  Related to BigData.
+* Deno  Has inbuilt day to day features like date , login , helps to developers to ease web development. 
 
 ## **Software Management/Project Management/Software Industry**
-* CMMI Ratings
-* Agile
+* CMMI Ratings for the software companies on the basis of  various factors such as software infrastructure etc.
+* Agile  Mindset for software development.(Inshort)
 
