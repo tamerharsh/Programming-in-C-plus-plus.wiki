@@ -10,7 +10,7 @@
 
 `git add <file name>` //for individual files
 
-* Commit the files.
+* Commit the files
 
 `git commit -m "[#<issue number>]<message name>"`
 
@@ -24,6 +24,16 @@
 
 ***
 
+* Delete a branch locally
+
+`git branch -d localBranchName`
+
+* Delete branch remotely
+
+`git push origin --delete remoteBranchName`
+
+***
+
 * How to delete the last commit 
 
 (a) from local  
@@ -34,7 +44,7 @@
 
 ***
 
-(b) Remove last commit from Remote branch after removing from local repo.
+(b) Remove last commit from Remote branch after removing from local repo
 
 `git push origin +HEAD` 
 
