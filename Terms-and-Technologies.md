@@ -9,7 +9,7 @@
 * 
 
 ## **Technologies/Tools/Software**
-* HDFS  Related to BigData.
+* HDFS  Related to BigData. https://www.geeksforgeeks.org/introduction-to-hadoop-distributed-file-systemhdfs/
 * Deno  Has inbuilt day to day features like date , login , helps to developers to ease web development. 
 
 ## **Software Management/Project Management/Software Industry**
