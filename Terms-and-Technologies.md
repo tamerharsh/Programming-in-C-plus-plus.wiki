@@ -1,7 +1,8 @@
 
 ## **Coding Jargons/Terms** 
 * IODD  Device info.
-* CTPR Design Pattern   
+* CTPR Design Pattern  
+*TLDR; Too Long Did not Write
 
 
 ## **Testing Jargons/Terms** 
