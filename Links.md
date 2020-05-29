@@ -4,6 +4,7 @@
 * Fluent C++
 * Vishal chavatiya http://www.vishalchovatiya.com
 * Good cpp practices repo https://github.com/stan-dev
+* ISO cppcore guidelines https://github.com/isocpp/CppCoreGuidelines/blob/master/CppCoreGuidelines.md
 
 ## **Memory Management**
 * Memeory management https://www.bogotobogo.com/cplusplus/memoryallocation.php
