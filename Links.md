@@ -1,10 +1,11 @@
 ### **CPP in General**
 * https://awesomecpp.com/
 * Anthony Cassandra https://github.com/AnthonyCalandra/modern-cpp-features
-* Fluent C++
+* Fluent C++ https://www.fluentcpp.com/
 * Vishal chavatiya http://www.vishalchovatiya.com
 * Good cpp practices repo https://github.com/stan-dev
 * ISO cppcore guidelines https://github.com/isocpp/CppCoreGuidelines/blob/master/CppCoreGuidelines.md
+* *[Prefer]*Good github link for all C++ guidelines/Best Practices and lot of links for other blogs https://github.com/rigtorp/awesome-modern-cpp
 
 ## **Memory Management**
 * Memeory management https://www.bogotobogo.com/cplusplus/memoryallocation.php
