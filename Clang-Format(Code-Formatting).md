@@ -1,7 +1,11 @@
 # clang-format file 
 
+### References
 * [Documentation](https://clang.llvm.org/docs/ClangFormat.html)
 * [Standard Formatting :Ege](https://github.com/graugans/cmake-template/blob/master/.clang-format)
+* [Jason Turner :Youtube link](https://www.youtube.com/watch?v=YbgH7yat-Jo&feature=youtu.be)
+* [Github link : Jason Turner: lefticus](https://github.com/lefticus/cpp_starter_project)
+
 
 
 ### Some commands 
@@ -25,3 +29,5 @@ WebKit A style complying with WebKit’s style guide
 Microsoft A style complying with Microsoft’s style guide
 
 GNU A style complying with the GNU coding standards```
+
+
