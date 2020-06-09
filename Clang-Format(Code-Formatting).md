@@ -1,6 +1,7 @@
 # clang-format file 
 
 * [Documentation](https://clang.llvm.org/docs/ClangFormat.html)
+* [Standard Formatting :Ege](https://github.com/graugans/cmake-template/blob/master/.clang-format)
 
 
 ### Some commands 
