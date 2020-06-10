@@ -1,1 +1,1 @@
-[Docker for C++](https://github.com/foonathan/docker)
+[Docker for C++ : Foonathan](https://github.com/foonathan/docker)
