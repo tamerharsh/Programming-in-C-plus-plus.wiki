@@ -1,1 +1,1 @@
-[Docker for C++](foonathan/docker: Lightweight containers for building C++)
+[Docker for C++](https://github.com/foonathan/docker)
