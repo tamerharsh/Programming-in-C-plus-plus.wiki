@@ -58,3 +58,7 @@ Go to your branch
 ### Note
 * All things of target will come to your branch.
 * Makes the  commit history uncluttered.
+
+### Sqaush Two commits into one.
+[Squash two commits into one commit.](https://stackoverflow.com/questions/2563632/how-can-i-merge-two-commits-into-one-if-i-already-started-rebase)
+
