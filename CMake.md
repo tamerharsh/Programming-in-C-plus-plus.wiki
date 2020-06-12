@@ -1,0 +1,1 @@
+[cmake:packaging tutorial](https://codingnest.com/basic-cmake-part-2/)
