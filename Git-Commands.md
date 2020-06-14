@@ -1,8 +1,10 @@
-* Create New branch
+###  How to create a new branch and push it to remote repository?
+
+* Make a branch 
 
 `git checkout -b <branch name>`
 
-* Add to files from local to staging area
+*  Add to files from local to staging area
 
 `git add .`  // for adding all the files
 
@@ -18,23 +20,20 @@
 
 `git push origin <branch name>` 
 
-* Rename git branch name
- 
-` git branch -m new-name`
 
 ***
 
-* Delete a branch locally
+### How to delete a branch locally?
 
 `git branch -d localBranchName`
 
-* Delete branch remotely
+### How to Delete branch remotely?
 
 `git push origin --delete remoteBranchName`
 
 ***
 
-* How to delete the last commit 
+### How to delete the last commit ? 
 
 (a) from local  
 
@@ -44,21 +43,33 @@
 
 ***
 
-(b) Remove last commit from Remote branch after removing from local repo
+(b) How to remove last commit from Remote branch after removing from local repo?
 
 `git push origin +HEAD` 
 
 ***
 
-* Rebase 
+
+### How to Rebase your branch ? 
 
 Go to your branch 
 
 `git rebase <target_branch>`
+
 ### Note
 * All things of target will come to your branch.
 * Makes the  commit history uncluttered.
 
-### Sqaush Two commits into one.
+***
+
+### How to Squash Two commits into one?
 [Squash two commits into one commit.](https://stackoverflow.com/questions/2563632/how-can-i-merge-two-commits-into-one-if-i-already-started-rebase)
 
+***
+
+### How to rename your git branch?
+
+* move to the branch to be renamed.
+
+   ``` git branch -m <new_name> ```
+ 
