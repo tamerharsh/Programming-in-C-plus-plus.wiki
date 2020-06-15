@@ -38,9 +38,17 @@
 (a) from local  
 
 `git reset --hard HEAD^`
+
 (or)
  `git reset HEAD^`
 
+(or)
+
+`git reset --hard HEAD~N `
+
+example you are at commit feature/one and to remove this commit use command :-
+
+ `git resert --hard HEAD~1`
 ***
 
 (b) How to remove last commit from Remote branch after removing from local repo?
