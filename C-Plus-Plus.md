@@ -21,3 +21,16 @@
 ` __int32 is synonymous with type int`
 
 `__int64 type is synonymous with type long long`
+
+
+* New String Literal
+
+```csharp
+
+char * a=u8"string" //UTF-8 string.
+
+char16_t* b=u"string";//to define UTF-16 string.
+
+char32_t* c=U"string";//To define an UTF-32 string.
+
+char* d=R"string" //to define raw string.
