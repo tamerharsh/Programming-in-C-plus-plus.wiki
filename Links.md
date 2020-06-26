@@ -27,3 +27,10 @@
 ### **Docker Repos**
 * Student Project under Instructor Vimal Daga https://github.com/karmveerranawat/docker_project
 * C++ Docker Combo https://medium.com/@mfcollins3/shipping-c-programs-in-docker-1d79568f6f52
+
+### ** Computer Vision **
+* Standford Course https://github.com/StanfordVL/CS131_release/tree/master/hw0_release
+
+
+### ** DSA **
+* http://web.stanford.edu/class/cs161/index.html
