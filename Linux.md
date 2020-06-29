@@ -1,0 +1,1 @@
+[Unix Architecture](https://www.elprocus.com/unix-architecture-and-properties/)
