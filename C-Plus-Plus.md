@@ -34,3 +34,6 @@ char16_t* b=u"string";//to define UTF-16 string.
 char32_t* c=U"string";//To define an UTF-32 string.
 
 char* d=R"string" //to define raw string.
+
+
+[BIT MANIPULATION](https://www.youtube.com/watch?v=XykJzVbrf3s)
