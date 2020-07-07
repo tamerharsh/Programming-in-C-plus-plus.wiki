@@ -39,3 +39,6 @@
 ### ** Logger **
 
 [PAYTM LOGGER](https://github.com/paytm/lgr/blob/master/index.js)
+
+### History of Computer ###
+[History of Computer Prof .Abhijeet Das IITKGP](http://cse.iitkgp.ac.in/~abhij/download/doc/HoC.pdf)
