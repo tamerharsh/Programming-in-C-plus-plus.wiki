@@ -34,3 +34,8 @@
 
 ### ** DSA **
 * http://web.stanford.edu/class/cs161/index.html
+
+
+### ** Logger **
+
+[PAYTM LOGGER](https://github.com/paytm/lgr/blob/master/index.js)
