@@ -7,20 +7,23 @@ Async means , Example :- A thread is requested to complete a task say fetching d
 BOOST async
 ### io_context
 To use boost async  one has to use boost::asio::io_context object which communicates with the OS for any IO operation that has to happen.
-example tcp
+example tcp.
 
-
-' boost::asio::io_context io; '
+' boost::asio::io_context io; 
  
+
+fix here the picture of story of boost::asio cppcon.
+
+
 
 Concept of multithreading.
 How to make threads.
 // three methods 
 1. Function pointer 
 2. lambda 
-3. Functors.
+3. Functors
 
-std::thread library for defining threads.
+std::thread library for defining threads. codesbay youtube
 std::thread th{some_function, params};
  passing arugumets by ref.
 std::thread th{some_function, std::ref{param_var_name}};
@@ -29,13 +32,13 @@ std::thread th{[](){}};
 
 
 Promise and await, future.
-promise <<Future.  
+promise <<Future  
 
 
 
 
 Concept of Std::condition variable OS perspective.
 
-atomic operations
+atomic operations youtube link IITB 
 std::atomic 
 std::atomic.load etc..
