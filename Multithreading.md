@@ -1,0 +1,18 @@
+## Multithreading
+
+
+Boost async concepts.
+Async means , Example :- A thread is requested to complete a task say fetching data from server but while this operation/ process happens next line of code still continues to execute , meaning if its GUI while fetching the data from the server still you can access the other part of the GUI.
+
+BOOST async
+### io_context
+To use boost async  one has to use boost::asio::io_context object which communicates with the OS for any IO operation that has to happen.
+example tcp
+
+
+' boost::asio::io_context io; '
+ 
+
+Concept of multithreading.
+Concept of Std::condition variable OS perspective.
+
