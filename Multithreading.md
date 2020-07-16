@@ -14,5 +14,28 @@ example tcp
  
 
 Concept of multithreading.
+How to make threads.
+// three methods 
+1. Function pointer 
+2. lambda 
+3. Functors.
+
+std::thread library for defining threads.
+std::thread th{some_function, params};
+ passing arugumets by ref.
+std::thread th{some_function, std::ref{param_var_name}};
+//using lambda
+std::thread th{[](){}};
+
+
+Promise and await, future.
+promise <<Future.  
+
+
+
+
 Concept of Std::condition variable OS perspective.
 
+atomic operations
+std::atomic 
+std::atomic.load etc..
