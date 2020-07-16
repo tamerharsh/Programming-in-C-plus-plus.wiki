@@ -14,7 +14,7 @@ example tcp.
 
 fix here the picture of story of boost::asio cppcon.
 
-
+some multithreading points from java.
 
 Concept of multithreading.
 How to make threads.
