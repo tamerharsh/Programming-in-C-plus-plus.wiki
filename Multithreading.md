@@ -45,3 +45,5 @@ std::atomic.load etc..
 
 What are callbacks?
 [What are callbacks?](https://codeburst.io/javascript-what-the-heck-is-a-callback-aba4da2deced)
+
+JavaScript callback [javascript callback ](https://javascript.info/callbacks)
