@@ -37,3 +37,7 @@ char* d=R"string" //to define raw string.
 
 
 [BIT MANIPULATION](https://www.youtube.com/watch?v=XykJzVbrf3s)
+
+
+Why do exception handling ?
+TO separate code and error handling. [link](http://journals.ecs.soton.ac.uk/java/tutorial/java/exceptions/definition.html#advantageOne)
