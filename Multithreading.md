@@ -34,6 +34,12 @@ std::thread th{[](){}};
 Promise and await, future.
 promise <<Future  
 
+# Correct usage of synchronization primitives
+
+    - Prefer lock_guard over unique_lock where possible
+    - Use smart lock wrappers instead of raw std::mutex
+    - Use a dedicated mutex for blocking concurrent Call operations
+    - All waits on condition variables must use a predicate
 
 
 
