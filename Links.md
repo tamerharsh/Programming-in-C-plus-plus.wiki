@@ -45,3 +45,8 @@
 
 ### RoadMaps
 [Link ](https://github.com/kamranahmedse/developer-roadmap)
+
+### Top websites that every programmer should follow
+[IndiesHackers](https://www.indiehackers.com/start)
+[DevDocs](https://devdocs.io/cpp/)
+[Dev.to](https://dev.to/blaketweeted/readme-for-a-productive-2021-8nd)
