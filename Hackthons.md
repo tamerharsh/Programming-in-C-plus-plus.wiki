@@ -1,6 +1,10 @@
-============================
-Connecting local authorities
-================================
+# SAFER INDIA HACKATHON
+
+
+[Link of HACKATHON ](https://innovateindia.mygov.in/safer-india-hackathon/)
+
+## Connecting local authorities
+ 
 An online tool to establish seamless  communication/approval process  from local authorities.
 
 A lot of events that happens on road or road side get unnoticed , unapproved and done illegal due to time consuming process. Example  
@@ -27,9 +31,10 @@ Fully open source tools are used .
 [Impact]: 
 This tool will help to fasten the approvals and  redressal of complaints by local authorities which in turn helps locals to have serialized, commo
 
-=========================================================================
- SMART ANALYZER
-====================================
+  
+***
+## SMART ANALYZER
+ 
 
 Analysing various aspects from video feeds and create analytics for fast  decision making by authorities.
 
@@ -59,9 +64,9 @@ All are open source tools.
 Server , GPU processing cost ~ 5000Rs.
 
 
-============================
-Crash Investigation 
-======================
+***
+## Crash Investigation 
+
 Weightage based crash investigation tool. 
 
 Analysing accident can be very helpful in addressing the severity , cause and insurance claims.
