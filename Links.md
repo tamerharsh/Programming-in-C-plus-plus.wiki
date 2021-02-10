@@ -52,3 +52,6 @@
 [DevDocs](https://devdocs.io/cpp/)
 
 [Dev.to](https://dev.to/blaketweeted/readme-for-a-productive-2021-8nd)
+
+###  Python libs
+[Python libs](https://github.com/vinta/awesome-python#configuration)
