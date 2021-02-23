@@ -55,3 +55,7 @@
 
 ###  Python libs
 [Python libs](https://github.com/vinta/awesome-python#configuration)
+
+### DBMS
+[DBMS RoadMap by LoveBabbar](https://whimsical.com/dbms-roadmap-by-love-babbar-FmUi8ffVop33t3MmpVxPCo)
+Can be completed in 2hours per day for one week.
